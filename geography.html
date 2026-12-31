@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your world geography knowledge with the Geography Challenge.">
+    <title>Geography Challenge | My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="geography.css">
+</head>
+<body class="geography-page">
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">My Website</a>
+            <div class="nav-links">
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="geography.html" class="nav-link active">Geography Challenge</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="game-main">
+        <section class="game-heading">
+            <p class="eyebrow">TEST YOUR WORLD KNOWLEDGE</p>
+            <h1>Geography Challenge</h1>
+            <p class="description">Can you match every country with its capital?</p>
+        </section>
+
+        <section class="setup-panel" id="setup-panel">
+            <h2>Set up your challenge</h2>
+            <div class="settings-grid">
+                <label>
+                    Number of questions
+                    <select id="question-count">
+                        <option value="10">10 questions</option>
+                        <option value="25">25 questions</option>
+                        <option value="50">50 questions</option>
+                    </select>
+                </label>
+                <label>
+                    Continent
+                    <select id="continent">
+                        <option value="All">All continents</option>
+                        <option value="Africa">Africa</option>
+                        <option value="Asia">Asia</option>
+                        <option value="Europe">Europe</option>
+                        <option value="North America">North America</option>
+                        <option value="South America">South America</option>
+                        <option value="Oceania">Oceania</option>
+                    </select>
+                </label>
+                <label>
+                    Difficulty
+                    <select id="difficulty">
+                        <option value="All">All difficulties</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                        <option value="Expert">Expert</option>
+                    </select>
+                </label>
+            </div>
+            <p class="setup-note" id="available-note">Choose your settings and start playing.</p>
+            <button class="button primary-button" id="start-button">Start challenge</button>
+        </section>
+
+        <section class="quiz-panel hidden" id="quiz-panel" aria-live="polite">
+            <div class="quiz-topline">
+                <span id="question-counter">Question 1 of 10</span>
+                <span id="score-counter">Score: 0</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+            <p class="question-label">WHAT IS THE CAPITAL OF</p>
+            <h2 class="country-name" id="country-name">Australia</h2>
+            <div class="answers" id="answers"></div>
+            <p class="feedback" id="feedback" role="status"></p>
+            <button class="button primary-button hidden" id="next-button">Next question</button>
+        </section>
+
+        <section class="results-panel hidden" id="results-panel" aria-live="polite">
+            <p class="eyebrow">CHALLENGE COMPLETE</p>
+            <h2 id="result-heading">Well done!</h2>
+            <p class="final-score" id="final-score">8 / 10</p>
+            <p class="result-message" id="result-message"></p>
+            <div class="result-stats">
+                <div><strong id="correct-stat">8</strong><span>Correct</span></div>
+                <div><strong id="incorrect-stat">2</strong><span>Incorrect</span></div>
+                <div><strong id="accuracy-stat">80%</strong><span>Accuracy</span></div>
+            </div>
+            <button class="button primary-button" id="play-again-button">Play again</button>
+            <a class="back-link" href="index.html">Back to homepage</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+    <script src="geography.js"></script>
+</body>
+</html>
