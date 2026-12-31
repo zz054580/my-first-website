@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Civilization</title>
+    <link rel="stylesheet" href="civilization.css">
+</head>
+<body>
+    <header class="game-header">
+        <a class="brand" href="index.html">← My Website</a>
+        <div class="header-title">
+            <span class="eyebrow">A SETTLEMENT-BUILDING GAME</span>
+            <h1>Tiny Civilization</h1>
+        </div>
+        <button id="reset-button" class="button button-quiet">New Game</button>
+    </header>
+
+    <main class="game-layout">
+        <section class="top-panel">
+            <div class="resource-card"><span>🍞 Food</span><strong id="food">30</strong></div>
+            <div class="resource-card"><span>🪵 Wood</span><strong id="wood">25</strong></div>
+            <div class="resource-card"><span>🪨 Stone</span><strong id="stone">10</strong></div>
+            <div class="resource-card"><span>🪙 Gold</span><strong id="gold">10</strong></div>
+            <div class="resource-card population"><span>👥 Population</span><strong id="population">5 / 10</strong></div>
+        </section>
+
+        <section class="main-grid">
+            <div class="map-panel panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">YOUR KINGDOM</p>
+                        <h2 id="settlement-name">New Hope</h2>
+                    </div>
+                    <div class="day-counter">Day <strong id="day">1</strong></div>
+                </div>
+                <p class="instruction" id="instruction">Choose a building, then select an empty tile.</p>
+                <div id="map" class="map" aria-label="Settlement map"></div>
+                <div class="map-legend">
+                    <span>🌲 Forest</span><span>⛰️ Hills</span><span>🌱 Meadow</span><span>🏠 Your buildings</span>
+                </div>
+            </div>
+
+            <aside class="side-column">
+                <section class="panel build-panel">
+                    <p class="eyebrow">EXPAND YOUR SETTLEMENT</p>
+                    <h2>Build</h2>
+                    <div id="building-list" class="building-list">
+                        <button class="building-option selected" data-building="house">
+                            <span class="building-icon">🏠</span><span class="building-copy"><b>House</b><small>+5 housing</small></span><span class="cost">🪵 10</span>
+                        </button>
+                        <button class="building-option" data-building="farm">
+                            <span class="building-icon">🌾</span><span class="building-copy"><b>Farm</b><small>Produces food</small></span><span class="cost">🪵 8</span>
+                        </button>
+                        <button class="building-option" data-building="lumber">
+                            <span class="building-icon">🪓</span><span class="building-copy"><b>Lumber Camp</b><small>Produces wood</small></span><span class="cost">🪵 6</span>
+                        </button>
+                        <button class="building-option" data-building="quarry">
+                            <span class="building-icon">⛏️</span><span class="building-copy"><b>Quarry</b><small>Produces stone</small></span><span class="cost">🪵 5 · 🪨 3</span>
+                        </button>
+                        <button class="building-option" data-building="market">
+                            <span class="building-icon">🏪</span><span class="building-copy"><b>Market</b><small>Produces gold</small></span><span class="cost">🪵 12 · 🪨 5</span>
+                        </button>
+                    </div>
+                    <button id="cancel-build" class="text-button">Cancel selection</button>
+                </section>
+
+                <section class="panel stats-panel">
+                    <p class="eyebrow">SETTLEMENT STATUS</p>
+                    <h2>Overview</h2>
+                    <div class="stat-line"><span>Happiness</span><strong id="happiness">🙂 80%</strong></div>
+                    <div class="stat-line"><span>Housing</span><strong id="housing">10</strong></div>
+                    <div class="stat-line"><span>Buildings</span><strong id="building-count">1</strong></div>
+                    <div class="stat-line"><span>Daily food use</span><strong id="food-use">5</strong></div>
+                </section>
+            </aside>
+        </section>
+
+        <section class="bottom-panel panel">
+            <div>
+                <p class="eyebrow">YOUR NEXT STEPS</p>
+                <h2>Build a thriving settlement</h2>
+                <p id="goal-text">Build farms to keep your citizens fed, then expand your housing.</p>
+            </div>
+            <button id="next-day" class="button">End Day →</button>
+        </section>
+        <p id="message" class="message" role="status">Welcome, founder! Your settlement is ready.</p>
+    </main>
+
+    <footer class="game-footer">Tiny Civilization · Your little kingdom awaits.</footer>
+    <script src="civilization.js"></script>
+</body>
+</html>
